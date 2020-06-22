@@ -1,6 +1,6 @@
-# 1.0:
+### 1.0:
 First submit
-###1.2:
+### 1.2:
     Thanks to <jeff@lockerman.org>, I modified some class names from 2DLineXXX to UI2DLineXXX, because digits as first char of class name is not good.
     If you already use some of these classes, follow these steps:
         a.Find config file in your (UE4Project)/Config/DefaultEngine.ini
@@ -16,7 +16,7 @@ First submit
             +ActiveClassRedirects=(OldClassName="/Script/LGUI.2DLineRingFrame",NewClassName="/Script/LGUI.UI2DLineRingFrame")
             +ActiveClassRedirects=(OldClassName="/Script/LGUI.2DLineRingFrameActor",NewClassName="/Script/LGUI.UI2DLineRingFrameActor")
     After these steps, the engine should should recognize these new classes.
-###1.3:
+### 1.3:
     Change some editor icon.
     Add new editor enter on toolbar, with LGUI icon button.
     Add new editor helper function "Change Trace Channel", this can quickly change UI element's trace channel with hierarchy.
