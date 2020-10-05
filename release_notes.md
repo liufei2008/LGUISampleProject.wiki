@@ -267,3 +267,19 @@ Change LGUICanvas's update methold. Basicall the old methold will update hierarc
 #### Fix:
 Fix ScreenSpaceUI preview in editor viewport.
 Other fix: crash caused by LGUICanvas, pixel perfect render of UIText.
+## 2.9
+#### NewFeature:
+TextAnimation, WOW!!! You can use UIEffectTextAnimation to customize it.
+LGUIDrawableEvent now support multiple component of same type on actor, use component name to identify.
+LGUIDrawableEvent now get a very clean and clear editor interface.
+LGUIPlayTween, for quick setup tween animation.
+LGUIComponentReference now get a specific blueprint node, that you can get component directly.
+#### Fix:
+Fix LGUICanvasScaler scale and size issue.
+Fix Layout update issue, when there is hierarchy nested LGUICanvas exist.
+## 2.9.1
+#### NewFeature:
+LGUIDrawableEvent now have preset parameter struct, like LGUIDrawableEvent_Float/ LGUIDrawableEvent_Int32...
+#### Fix;
+Fix UIPlayTween's loop issue.
+Fix LGUIDrawableEvent's editor issue when use Vector2/Vector3/Vector4/Color/LinearColor/Rotator as parameter.
