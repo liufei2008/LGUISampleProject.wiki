@@ -296,4 +296,4 @@ Duplicated screen space UI on viewport, when PIE with multiplayer(player count m
 #### Fix:  
 Fix a crashed caused by Raycaster.  
 Fix problems with undo system.  
-    Thanks to Wifi(it's acturally a name), he helped testing this plugin.  
+--Thanks to Wifi(it's acturally a name), he helped testing this plugin.  
