@@ -294,6 +294,6 @@ Avoid GWorld for LTweenActor creation, so LTween related code should provide a o
 Duplicated screen space UI on viewport, when PIE with multiplayer(player count more than 1).
 ## 2.9.5
 #### Fix:
-Fix a crashed caused by Raycaster.
-Fix problems with undo system.
+Fix a crashed caused by Raycaster.  
+Fix problems with undo system.  
     Thanks to Wifi(it's acturally a name), he helped testing this plugin.
