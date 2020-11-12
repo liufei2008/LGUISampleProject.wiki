@@ -283,3 +283,17 @@ LGUIDrawableEvent now have preset parameter struct, like LGUIDrawableEvent_Float
 #### Fix;
 Fix UIPlayTween's loop issue.
 Fix LGUIDrawableEvent's editor issue when use Vector2/Vector3/Vector4/Color/LinearColor/Rotator as parameter.
+## 2.9.2
+#### NewFeature:
+Android platform ready!
+## 2.9.3
+#### Fix:
+Avoid GWorld for LTweenActor creation, so LTween related code should provide a object to get world.
+## 2.9.4
+#### Fix:
+Duplicated screen space UI on viewport, when PIE with multiplayer(player count more than 1).
+## 2.9.5
+#### Fix:
+Fix a crashed caused by Raycaster.
+Fix problems with undo system.
+    Thanks to Wifi(it's acturally a name), he helped testing this plugin.
